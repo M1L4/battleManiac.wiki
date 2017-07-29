@@ -1,2 +1,2 @@
 Welcome to the battleManiac wiki!
-![](https://image.ibb.co/mfAzUk/ProBot2.png)
+[temporary wiki](https://proshine-bot.com/thread-2530.html)

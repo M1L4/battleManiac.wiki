@@ -1,2 +1,2 @@
 Welcome to the battleManiac wiki!
-![](https://ibb.co/gJpF25)
+![test](https://ibb.co/gJpF25)
